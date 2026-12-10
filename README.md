@@ -1,5 +1,8 @@
 # Resolution of Question 3.3 of Bracci & Ökten (2025)
 
+[![unsolved-science PR #4878](https://img.shields.io/badge/unsolved--science-PR%20%234878-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4878)
+[![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](Question33.lean)
+
 ## Problem Statement
 
 From F. Bracci and A. Y. Ökten, "Some open questions and conjectures about visibility and iteration in bounded convex domains in $\mathbb{C}^N$", *Complex Analysis and its Synergies* **11** (2025), Paper No. 23 (`arXiv:2507.19967`), **Question 3.3**:
