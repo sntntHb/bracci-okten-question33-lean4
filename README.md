@@ -3,6 +3,7 @@
 [![unsolved-science PR #4878](https://img.shields.io/badge/unsolved--science-PR%20%234878-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4878)
 [![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](Question33.lean)
 [![Verify Lean 4](https://github.com/sntntHb/bracci-okten-question33-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/bracci-okten-question33-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25075984.svg)](https://doi.org/10.5281/zenodo.25075984)
 
 ## Problem Statement
 
